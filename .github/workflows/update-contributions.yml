@@ -64,7 +64,18 @@ jobs:
           sudo apt-get update
           sudo apt-get install --no-install-recommends -y inkscape fonts-liberation
       - name: Set up ImageMagick 7
-        uses: mfinelli/setup-imagemagick@v8
+        run: |
+          sudo apt-get install --no-install-recommends -y libfuse2
+          version=7.1.2-36
+          bin_dir="$RUNNER_TEMP/imagemagick/bin"
+          mkdir -p "$bin_dir"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/ImageMagick/ImageMagick/releases/download/$version/ImageMagick-$version-x86_64.AppImage" \
+            --output "$bin_dir/magick"
+          printf '%s  %s\n' '68cca0053a8f82206e72400014f32f4b654e9807f45928a2325a1d14d695fb3a' "$bin_dir/magick" | sha256sum --check --strict
+          chmod +x "$bin_dir/magick"
+          "$bin_dir/magick" -version
+          printf '%s\n' "$bin_dir" >> "$GITHUB_PATH"
       - name: Generate SVG, HTML and data
         env:
           GH_TOKEN: ${{ github.token }}
