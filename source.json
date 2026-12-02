@@ -10,7 +10,7 @@
             "url": "https://github.com/DaisukeDaisuke",
             "contributionsCollection": {
               "contributionCalendar": {
-                "totalContributions": 3899,
+                "totalContributions": 3979,
                 "weeks": [
                   {
                     "contributionDays": [
@@ -1836,6 +1836,55 @@
                         "date": "2026-11-23",
                         "contributionCount": 1,
                         "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
+                        "date": "2026-11-24",
+                        "contributionCount": 0,
+                        "contributionLevel": "NONE"
+                      },
+                      {
+                        "date": "2026-11-25",
+                        "contributionCount": 0,
+                        "contributionLevel": "NONE"
+                      },
+                      {
+                        "date": "2026-11-26",
+                        "contributionCount": 4,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
+                        "date": "2026-11-27",
+                        "contributionCount": 38,
+                        "contributionLevel": "THIRD_QUARTILE"
+                      },
+                      {
+                        "date": "2026-11-28",
+                        "contributionCount": 4,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      }
+                    ]
+                  },
+                  {
+                    "contributionDays": [
+                      {
+                        "date": "2026-11-29",
+                        "contributionCount": 19,
+                        "contributionLevel": "SECOND_QUARTILE"
+                      },
+                      {
+                        "date": "2026-11-30",
+                        "contributionCount": 14,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
+                        "date": "2026-12-01",
+                        "contributionCount": 1,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
+                        "date": "2026-12-02",
+                        "contributionCount": 0,
+                        "contributionLevel": "NONE"
                       }
                     ]
                   }
@@ -1847,7 +1896,7 @@
             "cost": 1,
             "limit": 5000,
             "remaining": 4999,
-            "resetAt": "2026-11-23T07:35:36Z"
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -3914,8 +3963,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4999,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4998,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -5977,8 +6026,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4998,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4997,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -8040,8 +8089,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4997,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4999,
+            "resetAt": "2026-12-02T04:19:25Z"
           }
         }
       },
@@ -10103,8 +10152,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4998,
-            "resetAt": "2026-11-23T07:35:36Z"
+            "remaining": 4996,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -12171,8 +12220,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4996,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4995,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -14234,8 +14283,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4997,
-            "resetAt": "2026-11-23T07:35:36Z"
+            "remaining": 4994,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -16297,8 +16346,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4995,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4993,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -18360,8 +18409,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4994,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4992,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
@@ -20428,8 +20477,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4996,
-            "resetAt": "2026-11-23T07:35:36Z"
+            "remaining": 4998,
+            "resetAt": "2026-12-02T04:19:25Z"
           }
         }
       },
@@ -22491,8 +22540,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4993,
-            "resetAt": "2026-11-23T07:35:38Z"
+            "remaining": 4991,
+            "resetAt": "2026-12-02T04:19:20Z"
           }
         }
       },
