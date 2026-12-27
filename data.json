@@ -6,13 +6,13 @@
     "sourceName": "GitHub公式GraphQL API",
     "sourceUrl": "https://api.github.com/graphql",
     "sourceType": "github-graphql",
-    "dataApiRequests": 2,
+    "dataApiRequests": 11,
     "rateLimit": {
       "year": 2025,
       "cost": 1,
       "limit": 5000,
-      "remaining": 4998,
-      "resetAt": "2026-12-07T08:22:03Z"
+      "remaining": 4993,
+      "resetAt": "2026-12-27T13:44:02Z"
     },
     "rateLimitHistory": [
       {
@@ -20,34 +20,87 @@
         "cost": 1,
         "limit": 5000,
         "remaining": 4999,
-        "resetAt": "2026-12-07T08:22:03Z"
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2016,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4998,
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2017,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4997,
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2018,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4999,
+        "resetAt": "2026-12-27T13:44:07Z"
+      },
+      {
+        "year": 2019,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4996,
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2020,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4995,
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2021,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4994,
+        "resetAt": "2026-12-27T13:44:02Z"
+      },
+      {
+        "year": 2022,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4998,
+        "resetAt": "2026-12-27T13:44:07Z"
+      },
+      {
+        "year": 2023,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4997,
+        "resetAt": "2026-12-27T13:44:07Z"
+      },
+      {
+        "year": 2024,
+        "cost": 1,
+        "limit": 5000,
+        "remaining": 4996,
+        "resetAt": "2026-12-27T13:44:07Z"
       },
       {
         "year": 2025,
         "cost": 1,
         "limit": 5000,
-        "remaining": 4998,
-        "resetAt": "2026-12-07T08:22:03Z"
+        "remaining": 4993,
+        "resetAt": "2026-12-27T13:44:02Z"
       }
     ],
-    "historicalCachedYears": [
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ],
+    "historicalCachedYears": [],
     "historicalCacheThrough": 2024,
     "minimumRequestIntervalSeconds": 1.2,
-    "dataFetchedAt": "2026-12-07T07:22:05.376126+00:00",
+    "dataFetchedAt": "2026-12-27T12:44:19.989558+00:00",
     "periodStart": "2016-01-01",
-    "periodEnd": "2026-12-07",
+    "periodEnd": "2026-12-27",
     "cutoffTimezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-07T16:22:05.491262+09:00",
+    "generatedAt": "2026-12-27T21:44:20.125515+09:00",
     "palette": [
       "#eff2f5",
       "#aceebb",
@@ -56,17 +109,17 @@
       "#116329"
     ],
     "preAccountDaysExcludedFromRates": 71,
-    "futureDaysExcluded": 24,
+    "futureDaysExcluded": 4,
     "dayBoundary": "GitHub dates are preserved; no timezone redistribution"
   },
   "summary": {
-    "total": 8808,
-    "observedDays": 3994,
-    "eligibleDays": 3923,
-    "activeDays": 1430,
-    "activeRate": 36.45,
-    "averagePerDay": 2.245,
-    "averagePerActiveDay": 6.159,
+    "total": 9015,
+    "observedDays": 4014,
+    "eligibleDays": 3943,
+    "activeDays": 1445,
+    "activeRate": 36.65,
+    "averagePerDay": 2.286,
+    "averagePerActiveDay": 6.239,
     "maxDailyCount": 145,
     "peakDates": [
       "2026-10-05"
@@ -77,12 +130,12 @@
       "end": "2025-09-06"
     },
     "currentStreak": {
-      "days": 1,
-      "start": "2026-12-07",
-      "end": "2026-12-07"
+      "days": 0,
+      "start": null,
+      "end": null
     },
     "firstActiveDate": "2016-03-12",
-    "latestActiveDate": "2026-12-07"
+    "latestActiveDate": "2026-12-26"
   },
   "days": [
     {
@@ -20052,8 +20105,108 @@
     },
     {
       "date": "2026-12-07",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-08",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-09",
+      "count": 18,
+      "level": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 19,
+      "level": 2
+    },
+    {
+      "date": "2026-12-13",
+      "count": 29,
+      "level": 2
+    },
+    {
+      "date": "2026-12-14",
+      "count": 31,
+      "level": 2
+    },
+    {
+      "date": "2026-12-15",
+      "count": 26,
+      "level": 2
+    },
+    {
+      "date": "2026-12-16",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-12-17",
+      "count": 11,
+      "level": 1
+    },
+    {
+      "date": "2026-12-18",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 10,
+      "level": 1
+    },
+    {
+      "date": "2026-12-21",
+      "count": 20,
+      "level": 2
+    },
+    {
+      "date": "2026-12-22",
+      "count": 18,
+      "level": 1
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": 0
     }
   ],
   "years": [
@@ -20289,13 +20442,13 @@
       "comparisonChangePercent": 212.77
     },
     {
-      "total": 3980,
-      "observedDays": 341,
-      "eligibleDays": 341,
-      "activeDays": 281,
-      "activeRate": 82.4,
-      "averagePerDay": 11.672,
-      "averagePerActiveDay": 14.164,
+      "total": 4187,
+      "observedDays": 361,
+      "eligibleDays": 361,
+      "activeDays": 296,
+      "activeRate": 81.99,
+      "averagePerDay": 11.598,
+      "averagePerActiveDay": 14.145,
       "maxDailyCount": 145,
       "peakDates": [
         "2026-10-05"
@@ -20307,9 +20460,9 @@
       },
       "year": 2026,
       "partial": true,
-      "through": "2026-12-07",
-      "comparisonPreviousTotal": 1151,
-      "comparisonChangePercent": 245.79
+      "through": "2026-12-27",
+      "comparisonPreviousTotal": 1269,
+      "comparisonChangePercent": 229.94
     }
   ],
   "months": [
@@ -23221,22 +23374,21 @@
       "partial": false
     },
     {
-      "total": 2,
-      "observedDays": 7,
-      "eligibleDays": 7,
-      "activeDays": 2,
-      "activeRate": 28.57,
-      "averagePerDay": 0.286,
-      "averagePerActiveDay": 1.0,
-      "maxDailyCount": 1,
+      "total": 209,
+      "observedDays": 27,
+      "eligibleDays": 27,
+      "activeDays": 17,
+      "activeRate": 62.96,
+      "averagePerDay": 7.741,
+      "averagePerActiveDay": 12.294,
+      "maxDailyCount": 31,
       "peakDates": [
-        "2026-12-01",
-        "2026-12-07"
+        "2026-12-14"
       ],
       "longestStreak": {
-        "days": 1,
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "days": 7,
+        "start": "2026-12-12",
+        "end": "2026-12-18"
       },
       "month": "2026-12",
       "partial": true
@@ -23244,13 +23396,13 @@
   ],
   "weekdays": [
     {
-      "total": 1383,
-      "observedDays": 561,
-      "eligibleDays": 561,
-      "activeDays": 207,
-      "activeRate": 36.9,
-      "averagePerDay": 2.465,
-      "averagePerActiveDay": 6.681,
+      "total": 1435,
+      "observedDays": 563,
+      "eligibleDays": 563,
+      "activeDays": 209,
+      "activeRate": 37.12,
+      "averagePerDay": 2.549,
+      "averagePerActiveDay": 6.866,
       "maxDailyCount": 145,
       "peakDates": [
         "2026-10-05"
@@ -23264,13 +23416,13 @@
       "label": "月"
     },
     {
-      "total": 1218,
-      "observedDays": 560,
-      "eligibleDays": 560,
-      "activeDays": 204,
-      "activeRate": 36.43,
-      "averagePerDay": 2.175,
-      "averagePerActiveDay": 5.971,
+      "total": 1263,
+      "observedDays": 563,
+      "eligibleDays": 563,
+      "activeDays": 207,
+      "activeRate": 36.77,
+      "averagePerDay": 2.243,
+      "averagePerActiveDay": 6.101,
       "maxDailyCount": 73,
       "peakDates": [
         "2026-10-06"
@@ -23284,13 +23436,13 @@
       "label": "火"
     },
     {
-      "total": 1112,
-      "observedDays": 560,
-      "eligibleDays": 560,
-      "activeDays": 183,
-      "activeRate": 32.68,
-      "averagePerDay": 1.986,
-      "averagePerActiveDay": 6.077,
+      "total": 1142,
+      "observedDays": 563,
+      "eligibleDays": 563,
+      "activeDays": 185,
+      "activeRate": 32.86,
+      "averagePerDay": 2.028,
+      "averagePerActiveDay": 6.173,
       "maxDailyCount": 72,
       "peakDates": [
         "2026-10-07"
@@ -23304,13 +23456,13 @@
       "label": "水"
     },
     {
-      "total": 1327,
-      "observedDays": 560,
-      "eligibleDays": 560,
-      "activeDays": 191,
-      "activeRate": 34.11,
-      "averagePerDay": 2.37,
-      "averagePerActiveDay": 6.948,
+      "total": 1345,
+      "observedDays": 563,
+      "eligibleDays": 563,
+      "activeDays": 194,
+      "activeRate": 34.46,
+      "averagePerDay": 2.389,
+      "averagePerActiveDay": 6.933,
       "maxDailyCount": 63,
       "peakDates": [
         "2026-08-20"
@@ -23324,13 +23476,13 @@
       "label": "木"
     },
     {
-      "total": 1191,
-      "observedDays": 560,
-      "eligibleDays": 560,
-      "activeDays": 206,
-      "activeRate": 36.79,
-      "averagePerDay": 2.127,
-      "averagePerActiveDay": 5.782,
+      "total": 1194,
+      "observedDays": 563,
+      "eligibleDays": 563,
+      "activeDays": 207,
+      "activeRate": 36.77,
+      "averagePerDay": 2.121,
+      "averagePerActiveDay": 5.768,
       "maxDailyCount": 90,
       "peakDates": [
         "2026-10-02"
@@ -23344,13 +23496,13 @@
       "label": "金"
     },
     {
-      "total": 1203,
-      "observedDays": 561,
-      "eligibleDays": 561,
-      "activeDays": 232,
-      "activeRate": 41.35,
-      "averagePerDay": 2.144,
-      "averagePerActiveDay": 5.185,
+      "total": 1223,
+      "observedDays": 564,
+      "eligibleDays": 564,
+      "activeDays": 234,
+      "activeRate": 41.49,
+      "averagePerDay": 2.168,
+      "averagePerActiveDay": 5.226,
       "maxDailyCount": 71,
       "peakDates": [
         "2026-10-03"
@@ -23364,13 +23516,13 @@
       "label": "土"
     },
     {
-      "total": 1374,
-      "observedDays": 561,
-      "eligibleDays": 561,
-      "activeDays": 207,
-      "activeRate": 36.9,
-      "averagePerDay": 2.449,
-      "averagePerActiveDay": 6.638,
+      "total": 1413,
+      "observedDays": 564,
+      "eligibleDays": 564,
+      "activeDays": 209,
+      "activeRate": 37.06,
+      "averagePerDay": 2.505,
+      "averagePerActiveDay": 6.761,
       "maxDailyCount": 103,
       "peakDates": [
         "2026-10-04"
