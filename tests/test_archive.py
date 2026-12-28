@@ -170,7 +170,7 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,'without retry or fallback'):generate.fetch_graphql('Example',2025,dt.date(2026,1,7),'test-token')
         self.assertEqual(request.call_count,1)
 
-    def test_all_years_share_one_continuous_grid(self):
+    def test_all_years_share_one_grid_with_one_band_per_year(self):
         report=generate.build_report(sample_days(),meta(),2025,dt.date(2026,1,7))
         svg=render_report.render_svg(report)
         root=ET.fromstring(svg)
@@ -186,8 +186,11 @@ class ArchiveTests(unittest.TestCase):
         by_date={cell.attrib['data-date']:cell for cell in cells}
         december=by_date['2025-12-31'].attrib
         january=by_date['2026-01-01'].attrib
-        self.assertEqual(december['x'],january['x'])
-        self.assertEqual(int(january['y'])-int(december['y']),render_report.STEP)
+        # Split a week at New Year so both dates stay beside their own year label.
+        self.assertEqual(int(december['x']),render_report.LEFT + 52*render_report.STEP)
+        self.assertEqual(int(december['y']),render_report.TOP + (7+3)*render_report.STEP)
+        self.assertEqual(int(january['x']),render_report.LEFT)
+        self.assertEqual(int(january['y']),render_report.TOP + 4*render_report.STEP)
         labels=[node for node in root.iter() if 'data-year' in node.attrib]
         self.assertEqual([node.text for node in labels],['2026','2025'])
         self.assertLess(float(labels[0].attrib['y']),float(labels[1].attrib['y']))
@@ -205,6 +208,35 @@ class ArchiveTests(unittest.TestCase):
         self.assertNotIn('year-card',page)
         self.assertNotIn('集計条件',page)
         self.assertNotIn('<footer',page)
+
+    def test_december_does_not_overflow_into_an_unlabelled_year(self):
+        start, end = dt.date(2016,1,1), dt.date(2026,12,27)
+        days = [{'date':(start+dt.timedelta(days=i)).isoformat(),'count':0,'level':0}
+                for i in range((end-start).days+1)]
+        report = generate.build_report(days,dict(meta(),accountCreatedAt='2016-01-01T00:00:00Z'),start.year,end)
+        root = ET.fromstring(render_report.render_svg(report))
+        cells = [n for n in root.iter() if 'data-date' in n.attrib]
+        self.assertEqual([n.get('data-date') for n in cells],[d['date'] for d in days])
+        self.assertEqual(len({(n.get('x'),n.get('y')) for n in cells}),len(days))
+        labels = [n for n in root.iter() if 'data-year' in n.attrib]
+        self.assertEqual([int(n.text) for n in labels],list(range(2026,2015,-1)))
+        self.assertEqual(len([n for n in root.iter() if n.get('data-weekday')=='Mon']),len(labels))
+        for cell in cells:
+            date = dt.date.fromisoformat(cell.get('data-date'))
+            row = (int(cell.get('y'))-render_report.TOP)//render_report.STEP
+            self.assertEqual(divmod(row,7),(end.year-date.year,(date.weekday()+1)%7))
+
+    def test_leap_year_starting_on_saturday_fits_54_weeks(self):
+        start = dt.date(2028,1,1)
+        days = [{'date':(start+dt.timedelta(days=i)).isoformat(),'count':0,'level':0}
+                for i in range(366)]
+        report = generate.build_report(days,meta(),2028,dt.date(2028,12,31))
+        root = ET.fromstring(render_report.render_svg(report))
+        last = root.find('.//*[@data-date="2028-12-31"]')
+        self.assertEqual(int(last.get('x')),render_report.LEFT + 53*render_report.STEP)
+        self.assertEqual(int(last.get('y')),render_report.TOP)
+        monday = root.find('.//*[@data-weekday="Mon"]')
+        self.assertLess(int(last.get('x'))+render_report.CELL,int(monday.get('x')))
 
     def test_offline_outputs_and_template_embed_url(self):
         report=generate.build_report(sample_days(),meta(),2025,dt.date(2026,1,7))

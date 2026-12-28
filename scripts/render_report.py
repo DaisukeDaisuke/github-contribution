@@ -1,8 +1,7 @@
-"""Render all contribution dates as one continuous, wrapped calendar."""
+"""Render one Sunday-first contribution grid with a band per calendar year."""
 import datetime as dt
 import html
 import json
-import math
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -16,7 +15,7 @@ HALLOWEEN_PALETTES = {
     'dark': ['#151b23', '#fac68f', '#c46212', '#984b10', '#e3d04f'],
 }
 WEEKDAYS = ['月', '火', '水', '木', '金', '土', '日']
-COLUMNS = 52
+COLUMNS = 54  # A leap year starting on Saturday ends in the 54th week.
 STEP = 13
 CELL = 10
 LEFT = 36
@@ -30,10 +29,11 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
-def cell_position(origin, date, bands):
-    week, weekday = divmod((date - origin).days, 7)
-    band, column = divmod(week, COLUMNS)
-    band = bands - 1 - band
+def cell_position(date, latest_year):
+    first = date.replace(month=1, day=1)
+    offset = (first.weekday() + 1) % 7
+    column, weekday = divmod(offset + (date - first).days, 7)
+    band = latest_year - date.year
     return LEFT + column * STEP, TOP + (band * 7 + weekday) * STEP
 
 
@@ -72,32 +72,28 @@ def calendar_svg(report, interactive=False, theme='light', show_credit=True):
     meta = report['metadata']
     start = dt.date.fromisoformat(meta['periodStart'])
     end = dt.date.fromisoformat(meta['periodEnd'])
-    origin = start - dt.timedelta(days=(start.weekday() + 1) % 7)
-    weeks = (end - origin).days // 7 + 1
-    bands = math.ceil(weeks / COLUMNS)
-    grid_height = bands * 7 * STEP
+    years = range(end.year, start.year - 1, -1)
+    grid_height = len(years) * 7 * STEP
     height = TOP + grid_height + 29
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" class="calendar" role="img" aria-labelledby="map-title" data-layout="continuous" data-week-columns="{COLUMNS}" data-band-order="newest-first" data-theme="{theme}"><title id="map-title">{esc(meta["user"])} {meta["periodStart"]} — {meta["periodEnd"]}</title><style>text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}{svg_theme_styles(themes)}.calendar .day:hover,.calendar .day:focus{{outline:none;stroke:#0969da;stroke-width:1.5;stroke-opacity:1}}</style><rect class="canvas" width="{WIDTH}" height="{height}" fill="{colors["background"]}"/>']
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" class="calendar" role="img" aria-labelledby="map-title" data-layout="calendar-year" data-week-columns="{COLUMNS}" data-band-order="newest-first" data-theme="{theme}"><title id="map-title">{esc(meta["user"])} {meta["periodStart"]} — {meta["periodEnd"]}</title><style>text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}{svg_theme_styles(themes)}.calendar .day:hover,.calendar .day:focus{{outline:none;stroke:#0969da;stroke-width:1.5;stroke-opacity:1}}</style><rect class="canvas" width="{WIDTH}" height="{height}" fill="{colors["background"]}"/>']
     parts.append(text(LEFT,25,meta['user'],19,colors['foreground'],600,extra='class="primary"'))
     parts.append(text(WIDTH-17,25,f'{report["summary"]["total"]:,} contributions',13,colors['foreground'],extra='text-anchor="end" class="primary"'))
     parts.append(text(LEFT,45,meta['periodStart']+' — '+meta['periodEnd'],11,colors['muted']))
     parts.append(text(WIDTH-17,45,f'{report["summary"]["activeDays"]:,} days',11,colors['muted'],extra='text-anchor="end" data-stat="active-days"'))
-    for band in range(bands):
+    for band in range(len(years)):
         for label, row in [('Mon',1),('Wed',3),('Fri',5)]:
             parts.append(text(LEFT+COLUMNS*STEP+19,TOP+(band*7+row)*STEP+8,label,9,colors['muted'],extra=f'data-weekday="{label}"'))
     parts.append('<g id="contribution-grid">')
     for day in report['days']:
         date = dt.date.fromisoformat(day['date'])
-        x, y = cell_position(origin,date,bands)
+        x, y = cell_position(date, end.year)
         label = f'{day["date"]}（{WEEKDAYS[date.weekday()]}） · {day["count"]:,} contributions'
         attrs = f' data-date="{day["date"]}" data-count="{day["count"]}" data-level="{day["level"]}"'
         if interactive:
             attrs += f' tabindex="0" role="button" aria-label="{esc(label)}"'
         parts.append(f'<rect class="day" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" fill="{palette[day["level"]]}" stroke="{colors["stroke"]}" stroke-opacity="{colors["strokeOpacity"]}"{attrs}><title>{esc(label)}</title></rect>')
     parts.append('</g><g id="year-labels">')
-    for year in range(end.year,start.year-1,-1):
-        first = max(start,dt.date(year,1,1))
-        band = bands - 1 - ((first-origin).days//7)//COLUMNS
+    for band, year in enumerate(years):
         y = TOP + band*7*STEP + 3*STEP + CELL/2 + 4
         parts.append(text(2,y,year,13,colors['muted'],500,extra=f'data-year="{year}"'))
     parts.append('</g>')
