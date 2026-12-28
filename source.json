@@ -10,7 +10,7 @@
             "url": "https://github.com/DaisukeDaisuke",
             "contributionsCollection": {
               "contributionCalendar": {
-                "totalContributions": 4187,
+                "totalContributions": 4564,
                 "weeks": [
                   {
                     "contributionDays": [
@@ -94,17 +94,17 @@
                       },
                       {
                         "date": "2026-01-15",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
-                      },
-                      {
-                        "date": "2026-01-16",
-                        "contributionCount": 1,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2026-01-16",
+                        "contributionCount": 23,
+                        "contributionLevel": "SECOND_QUARTILE"
+                      },
+                      {
                         "date": "2026-01-17",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -157,27 +157,27 @@
                       },
                       {
                         "date": "2026-01-26",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
-                      },
-                      {
-                        "date": "2026-01-27",
-                        "contributionCount": 9,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2026-01-28",
-                        "contributionCount": 9,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2026-01-29",
                         "contributionCount": 16,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2026-01-27",
+                        "contributionCount": 26,
+                        "contributionLevel": "SECOND_QUARTILE"
+                      },
+                      {
+                        "date": "2026-01-28",
+                        "contributionCount": 18,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
+                        "date": "2026-01-29",
+                        "contributionCount": 31,
+                        "contributionLevel": "SECOND_QUARTILE"
+                      },
+                      {
                         "date": "2026-01-30",
-                        "contributionCount": 7,
+                        "contributionCount": 13,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -245,18 +245,18 @@
                       },
                       {
                         "date": "2026-02-11",
-                        "contributionCount": 19,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionCount": 38,
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-02-12",
-                        "contributionCount": 10,
+                        "contributionCount": 16,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-02-13",
-                        "contributionCount": 13,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 26,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-02-14",
@@ -352,7 +352,7 @@
                       },
                       {
                         "date": "2026-03-02",
-                        "contributionCount": 7,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -372,7 +372,7 @@
                       },
                       {
                         "date": "2026-03-06",
-                        "contributionCount": 6,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -587,7 +587,7 @@
                       {
                         "date": "2026-04-13",
                         "contributionCount": 56,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-04-14",
@@ -659,23 +659,23 @@
                     "contributionDays": [
                       {
                         "date": "2026-04-26",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-04-27",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-04-28",
-                        "contributionCount": 5,
+                        "contributionCount": 10,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-04-29",
-                        "contributionCount": 24,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionCount": 48,
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-04-30",
@@ -698,27 +698,27 @@
                     "contributionDays": [
                       {
                         "date": "2026-05-03",
-                        "contributionCount": 2,
+                        "contributionCount": 3,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-04",
-                        "contributionCount": 4,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2026-05-05",
                         "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2026-05-05",
+                        "contributionCount": 13,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
                         "date": "2026-05-06",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-07",
-                        "contributionCount": 3,
+                        "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -737,17 +737,17 @@
                     "contributionDays": [
                       {
                         "date": "2026-05-10",
-                        "contributionCount": 4,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2026-05-11",
                         "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2026-05-11",
+                        "contributionCount": 10,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
                         "date": "2026-05-12",
-                        "contributionCount": 4,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -781,13 +781,13 @@
                       },
                       {
                         "date": "2026-05-18",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-19",
-                        "contributionCount": 12,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 22,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-05-20",
@@ -796,17 +796,17 @@
                       },
                       {
                         "date": "2026-05-21",
-                        "contributionCount": 7,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-22",
-                        "contributionCount": 3,
+                        "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-23",
-                        "contributionCount": 6,
+                        "contributionCount": 11,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -815,12 +815,12 @@
                     "contributionDays": [
                       {
                         "date": "2026-05-24",
-                        "contributionCount": 29,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionCount": 55,
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-05-25",
-                        "contributionCount": 9,
+                        "contributionCount": 16,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -835,17 +835,17 @@
                       },
                       {
                         "date": "2026-05-28",
-                        "contributionCount": 2,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-29",
-                        "contributionCount": 5,
+                        "contributionCount": 10,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-05-30",
-                        "contributionCount": 2,
+                        "contributionCount": 3,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -859,7 +859,7 @@
                       },
                       {
                         "date": "2026-06-01",
-                        "contributionCount": 5,
+                        "contributionCount": 10,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -869,7 +869,7 @@
                       },
                       {
                         "date": "2026-06-03",
-                        "contributionCount": 8,
+                        "contributionCount": 15,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -898,27 +898,27 @@
                       },
                       {
                         "date": "2026-06-08",
-                        "contributionCount": 6,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-06-09",
-                        "contributionCount": 10,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 19,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-06-10",
-                        "contributionCount": 10,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 19,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-06-11",
-                        "contributionCount": 12,
+                        "contributionCount": 15,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-06-12",
-                        "contributionCount": 4,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -937,7 +937,7 @@
                       },
                       {
                         "date": "2026-06-15",
-                        "contributionCount": 3,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -948,7 +948,7 @@
                       {
                         "date": "2026-06-17",
                         "contributionCount": 37,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-06-18",
@@ -981,7 +981,7 @@
                       },
                       {
                         "date": "2026-06-23",
-                        "contributionCount": 8,
+                        "contributionCount": 10,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -1079,7 +1079,7 @@
                       },
                       {
                         "date": "2026-07-11",
-                        "contributionCount": 7,
+                        "contributionCount": 9,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -1284,7 +1284,7 @@
                       {
                         "date": "2026-08-16",
                         "contributionCount": 55,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-08-17",
@@ -1488,12 +1488,12 @@
                       },
                       {
                         "date": "2026-09-22",
-                        "contributionCount": 8,
+                        "contributionCount": 15,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-09-23",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -1517,7 +1517,7 @@
                     "contributionDays": [
                       {
                         "date": "2026-09-27",
-                        "contributionCount": 20,
+                        "contributionCount": 22,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
@@ -1538,7 +1538,7 @@
                       {
                         "date": "2026-10-01",
                         "contributionCount": 37,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-10-02",
@@ -1566,7 +1566,7 @@
                       },
                       {
                         "date": "2026-10-06",
-                        "contributionCount": 73,
+                        "contributionCount": 75,
                         "contributionLevel": "FOURTH_QUARTILE"
                       },
                       {
@@ -1582,11 +1582,11 @@
                       {
                         "date": "2026-10-09",
                         "contributionCount": 56,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2026-10-10",
-                        "contributionCount": 3,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -1600,7 +1600,7 @@
                       },
                       {
                         "date": "2026-10-12",
-                        "contributionCount": 11,
+                        "contributionCount": 14,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -1966,7 +1966,7 @@
                       },
                       {
                         "date": "2026-12-17",
-                        "contributionCount": 11,
+                        "contributionCount": 14,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -1985,37 +1985,37 @@
                     "contributionDays": [
                       {
                         "date": "2026-12-20",
-                        "contributionCount": 10,
+                        "contributionCount": 14,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-12-21",
-                        "contributionCount": 20,
+                        "contributionCount": 29,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-12-22",
-                        "contributionCount": 18,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 28,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2026-12-23",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
+                        "contributionCount": 11,
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-12-24",
-                        "contributionCount": 1,
+                        "contributionCount": 3,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-12-25",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
+                        "contributionCount": 12,
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2026-12-26",
-                        "contributionCount": 1,
+                        "contributionCount": 11,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -2026,6 +2026,11 @@
                         "date": "2026-12-27",
                         "contributionCount": 0,
                         "contributionLevel": "NONE"
+                      },
+                      {
+                        "date": "2026-12-28",
+                        "contributionCount": 10,
+                        "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
                   }
@@ -2037,7 +2042,7 @@
             "cost": 1,
             "limit": 5000,
             "remaining": 4999,
-            "resetAt": "2026-12-27T13:44:02Z"
+            "resetAt": "2026-12-28T08:49:51Z"
           }
         }
       },
@@ -4109,7 +4114,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2017,
@@ -6172,7 +6177,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2018,
@@ -8235,7 +8240,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2019,
@@ -10298,7 +10303,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2020,
@@ -12366,7 +12371,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2021,
@@ -14429,7 +14434,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2022,
@@ -16492,7 +16497,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2023,
@@ -18555,7 +18560,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2024,
@@ -20623,7 +20628,7 @@
           }
         }
       },
-      "cached": false
+      "cached": true
     },
     {
       "year": 2025,
@@ -20635,7 +20640,7 @@
             "url": "https://github.com/DaisukeDaisuke",
             "contributionsCollection": {
               "contributionCalendar": {
-                "totalContributions": 1298,
+                "totalContributions": 1468,
                 "weeks": [
                   {
                     "contributionDays": [
@@ -20783,12 +20788,12 @@
                       {
                         "date": "2025-01-26",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-01-27",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-01-28",
@@ -20803,7 +20808,7 @@
                       {
                         "date": "2025-01-30",
                         "contributionCount": 17,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-01-31",
@@ -20948,7 +20953,7 @@
                       },
                       {
                         "date": "2025-02-25",
-                        "contributionCount": 4,
+                        "contributionCount": 6,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -20958,12 +20963,12 @@
                       },
                       {
                         "date": "2025-02-27",
-                        "contributionCount": 4,
+                        "contributionCount": 6,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-02-28",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21041,12 +21046,12 @@
                       },
                       {
                         "date": "2025-03-14",
-                        "contributionCount": 4,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-03-15",
-                        "contributionCount": 11,
+                        "contributionCount": 15,
                         "contributionLevel": "SECOND_QUARTILE"
                       }
                     ]
@@ -21056,11 +21061,11 @@
                       {
                         "date": "2025-03-16",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-03-17",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21075,17 +21080,17 @@
                       },
                       {
                         "date": "2025-03-20",
-                        "contributionCount": 1,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2025-03-21",
                         "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2025-03-21",
+                        "contributionCount": 4,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
                         "date": "2025-03-22",
-                        "contributionCount": 8,
+                        "contributionCount": 16,
                         "contributionLevel": "SECOND_QUARTILE"
                       }
                     ]
@@ -21094,23 +21099,23 @@
                     "contributionDays": [
                       {
                         "date": "2025-03-23",
-                        "contributionCount": 22,
+                        "contributionCount": 42,
                         "contributionLevel": "FOURTH_QUARTILE"
                       },
                       {
                         "date": "2025-03-24",
-                        "contributionCount": 8,
+                        "contributionCount": 15,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-03-25",
-                        "contributionCount": 18,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionCount": 35,
+                        "contributionLevel": "FOURTH_QUARTILE"
                       },
                       {
                         "date": "2025-03-26",
-                        "contributionCount": 5,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 10,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-03-27",
@@ -21119,7 +21124,7 @@
                       },
                       {
                         "date": "2025-03-28",
-                        "contributionCount": 4,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21148,12 +21153,12 @@
                       },
                       {
                         "date": "2025-04-02",
-                        "contributionCount": 13,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionCount": 14,
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-04-03",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21172,17 +21177,17 @@
                     "contributionDays": [
                       {
                         "date": "2025-04-06",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-07",
-                        "contributionCount": 15,
+                        "contributionCount": 25,
                         "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-04-08",
-                        "contributionCount": 5,
+                        "contributionCount": 9,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21192,18 +21197,18 @@
                       },
                       {
                         "date": "2025-04-10",
-                        "contributionCount": 2,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-11",
-                        "contributionCount": 3,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-12",
-                        "contributionCount": 6,
-                        "contributionLevel": "FIRST_QUARTILE"
+                        "contributionCount": 10,
+                        "contributionLevel": "SECOND_QUARTILE"
                       }
                     ]
                   },
@@ -21211,13 +21216,13 @@
                     "contributionDays": [
                       {
                         "date": "2025-04-13",
-                        "contributionCount": 6,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-14",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-15",
@@ -21231,7 +21236,7 @@
                       },
                       {
                         "date": "2025-04-17",
-                        "contributionCount": 3,
+                        "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21241,7 +21246,7 @@
                       },
                       {
                         "date": "2025-04-19",
-                        "contributionCount": 3,
+                        "contributionCount": 6,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -21250,7 +21255,7 @@
                     "contributionDays": [
                       {
                         "date": "2025-04-20",
-                        "contributionCount": 2,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21260,27 +21265,27 @@
                       },
                       {
                         "date": "2025-04-22",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-23",
-                        "contributionCount": 5,
+                        "contributionCount": 9,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-24",
-                        "contributionCount": 3,
+                        "contributionCount": 6,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-25",
-                        "contributionCount": 4,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-26",
-                        "contributionCount": 1,
+                        "contributionCount": 2,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -21294,12 +21299,12 @@
                       },
                       {
                         "date": "2025-04-28",
-                        "contributionCount": 4,
+                        "contributionCount": 8,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-04-29",
-                        "contributionCount": 2,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21315,7 +21320,7 @@
                       {
                         "date": "2025-05-02",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-05-03",
@@ -21328,32 +21333,32 @@
                     "contributionDays": [
                       {
                         "date": "2025-05-04",
-                        "contributionCount": 2,
-                        "contributionLevel": "FIRST_QUARTILE"
-                      },
-                      {
-                        "date": "2025-05-05",
                         "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
+                        "date": "2025-05-05",
+                        "contributionCount": 8,
+                        "contributionLevel": "FIRST_QUARTILE"
+                      },
+                      {
                         "date": "2025-05-06",
-                        "contributionCount": 3,
+                        "contributionCount": 6,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-05-07",
-                        "contributionCount": 8,
+                        "contributionCount": 16,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-05-08",
-                        "contributionCount": 2,
+                        "contributionCount": 4,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-05-09",
-                        "contributionCount": 7,
+                        "contributionCount": 10,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
@@ -21445,7 +21450,7 @@
                     "contributionDays": [
                       {
                         "date": "2025-05-25",
-                        "contributionCount": 4,
+                        "contributionCount": 7,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21489,7 +21494,7 @@
                       },
                       {
                         "date": "2025-06-02",
-                        "contributionCount": 3,
+                        "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
@@ -21588,7 +21593,7 @@
                       {
                         "date": "2025-06-20",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-06-21",
@@ -21641,7 +21646,7 @@
                       {
                         "date": "2025-06-29",
                         "contributionCount": 22,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-06-30",
@@ -21651,12 +21656,12 @@
                       {
                         "date": "2025-07-01",
                         "contributionCount": 15,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-02",
                         "contributionCount": 23,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-07-03",
@@ -21666,12 +21671,12 @@
                       {
                         "date": "2025-07-04",
                         "contributionCount": 16,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-05",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
                   },
@@ -21685,17 +21690,17 @@
                       {
                         "date": "2025-07-07",
                         "contributionCount": 25,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-07-08",
                         "contributionCount": 17,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-09",
                         "contributionCount": 13,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-10",
@@ -21734,12 +21739,12 @@
                       {
                         "date": "2025-07-16",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-07-17",
                         "contributionCount": 14,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-18",
@@ -21783,7 +21788,7 @@
                       {
                         "date": "2025-07-25",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-07-26",
@@ -21807,7 +21812,7 @@
                       {
                         "date": "2025-07-29",
                         "contributionCount": 13,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-07-30",
@@ -21817,17 +21822,17 @@
                       {
                         "date": "2025-07-31",
                         "contributionCount": 21,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-08-01",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-08-02",
                         "contributionCount": 19,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       }
                     ]
                   },
@@ -21850,7 +21855,7 @@
                       },
                       {
                         "date": "2025-08-06",
-                        "contributionCount": 9,
+                        "contributionCount": 14,
                         "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
@@ -21861,7 +21866,7 @@
                       {
                         "date": "2025-08-08",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-08-09",
@@ -21885,7 +21890,7 @@
                       {
                         "date": "2025-08-12",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-08-13",
@@ -21963,12 +21968,12 @@
                       {
                         "date": "2025-08-26",
                         "contributionCount": 13,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-08-27",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-08-28",
@@ -21982,7 +21987,7 @@
                       },
                       {
                         "date": "2025-08-30",
-                        "contributionCount": 1,
+                        "contributionCount": 5,
                         "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
@@ -21991,13 +21996,13 @@
                     "contributionDays": [
                       {
                         "date": "2025-08-31",
-                        "contributionCount": 1,
+                        "contributionCount": 3,
                         "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-09-01",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-09-02",
@@ -22138,8 +22143,8 @@
                       },
                       {
                         "date": "2025-09-27",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
+                        "contributionCount": 1,
+                        "contributionLevel": "FIRST_QUARTILE"
                       }
                     ]
                   },
@@ -22152,13 +22157,13 @@
                       },
                       {
                         "date": "2025-09-29",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
+                        "contributionCount": 2,
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-09-30",
-                        "contributionCount": 0,
-                        "contributionLevel": "NONE"
+                        "contributionCount": 1,
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-10-01",
@@ -22226,7 +22231,7 @@
                       {
                         "date": "2025-10-12",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-10-13",
@@ -22285,17 +22290,17 @@
                       {
                         "date": "2025-10-23",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-10-24",
                         "contributionCount": 15,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-10-25",
                         "contributionCount": 25,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       }
                     ]
                   },
@@ -22309,7 +22314,7 @@
                       {
                         "date": "2025-10-27",
                         "contributionCount": 15,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-10-28",
@@ -22343,7 +22348,7 @@
                       {
                         "date": "2025-11-02",
                         "contributionCount": 7,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-11-03",
@@ -22392,7 +22397,7 @@
                       {
                         "date": "2025-11-11",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-11-12",
@@ -22441,7 +22446,7 @@
                       {
                         "date": "2025-11-20",
                         "contributionCount": 24,
-                        "contributionLevel": "FOURTH_QUARTILE"
+                        "contributionLevel": "THIRD_QUARTILE"
                       },
                       {
                         "date": "2025-11-21",
@@ -22538,17 +22543,17 @@
                       {
                         "date": "2025-12-07",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-12-08",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-12-09",
                         "contributionCount": 9,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-12-10",
@@ -22597,7 +22602,7 @@
                       {
                         "date": "2025-12-18",
                         "contributionCount": 7,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-12-19",
@@ -22641,12 +22646,12 @@
                       {
                         "date": "2025-12-26",
                         "contributionCount": 8,
-                        "contributionLevel": "SECOND_QUARTILE"
+                        "contributionLevel": "FIRST_QUARTILE"
                       },
                       {
                         "date": "2025-12-27",
                         "contributionCount": 14,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       }
                     ]
                   },
@@ -22665,7 +22670,7 @@
                       {
                         "date": "2025-12-30",
                         "contributionCount": 18,
-                        "contributionLevel": "THIRD_QUARTILE"
+                        "contributionLevel": "SECOND_QUARTILE"
                       },
                       {
                         "date": "2025-12-31",
@@ -22681,8 +22686,8 @@
           "rateLimit": {
             "cost": 1,
             "limit": 5000,
-            "remaining": 4993,
-            "resetAt": "2026-12-27T13:44:02Z"
+            "remaining": 4998,
+            "resetAt": "2026-12-28T08:49:51Z"
           }
         }
       },

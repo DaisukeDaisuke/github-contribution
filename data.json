@@ -6,13 +6,13 @@
     "sourceName": "GitHub公式GraphQL API",
     "sourceUrl": "https://api.github.com/graphql",
     "sourceType": "github-graphql",
-    "dataApiRequests": 11,
+    "dataApiRequests": 2,
     "rateLimit": {
       "year": 2025,
       "cost": 1,
       "limit": 5000,
-      "remaining": 4993,
-      "resetAt": "2026-12-27T13:44:02Z"
+      "remaining": 4998,
+      "resetAt": "2026-12-28T08:49:51Z"
     },
     "rateLimitHistory": [
       {
@@ -20,87 +20,34 @@
         "cost": 1,
         "limit": 5000,
         "remaining": 4999,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2016,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4998,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2017,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4997,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2018,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4999,
-        "resetAt": "2026-12-27T13:44:07Z"
-      },
-      {
-        "year": 2019,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4996,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2020,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4995,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2021,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4994,
-        "resetAt": "2026-12-27T13:44:02Z"
-      },
-      {
-        "year": 2022,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4998,
-        "resetAt": "2026-12-27T13:44:07Z"
-      },
-      {
-        "year": 2023,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4997,
-        "resetAt": "2026-12-27T13:44:07Z"
-      },
-      {
-        "year": 2024,
-        "cost": 1,
-        "limit": 5000,
-        "remaining": 4996,
-        "resetAt": "2026-12-27T13:44:07Z"
+        "resetAt": "2026-12-28T08:49:51Z"
       },
       {
         "year": 2025,
         "cost": 1,
         "limit": 5000,
-        "remaining": 4993,
-        "resetAt": "2026-12-27T13:44:02Z"
+        "remaining": 4998,
+        "resetAt": "2026-12-28T08:49:51Z"
       }
     ],
-    "historicalCachedYears": [],
+    "historicalCachedYears": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
     "historicalCacheThrough": 2024,
     "minimumRequestIntervalSeconds": 1.2,
-    "dataFetchedAt": "2026-12-27T12:44:19.989558+00:00",
+    "dataFetchedAt": "2026-12-28T07:49:53.837459+00:00",
     "periodStart": "2016-01-01",
-    "periodEnd": "2026-12-27",
+    "periodEnd": "2026-12-28",
     "cutoffTimezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-27T21:44:20.125515+09:00",
+    "generatedAt": "2026-12-28T16:49:53.969451+09:00",
     "palette": [
       "#eff2f5",
       "#aceebb",
@@ -109,17 +56,17 @@
       "#116329"
     ],
     "preAccountDaysExcludedFromRates": 71,
-    "futureDaysExcluded": 4,
+    "futureDaysExcluded": 3,
     "dayBoundary": "GitHub dates are preserved; no timezone redistribution"
   },
   "summary": {
-    "total": 9015,
-    "observedDays": 4014,
-    "eligibleDays": 3943,
-    "activeDays": 1445,
-    "activeRate": 36.65,
-    "averagePerDay": 2.286,
-    "averagePerActiveDay": 6.239,
+    "total": 9562,
+    "observedDays": 4015,
+    "eligibleDays": 3944,
+    "activeDays": 1453,
+    "activeRate": 36.84,
+    "averagePerDay": 2.424,
+    "averagePerActiveDay": 6.581,
     "maxDailyCount": 145,
     "peakDates": [
       "2026-10-05"
@@ -130,12 +77,12 @@
       "end": "2025-09-06"
     },
     "currentStreak": {
-      "days": 0,
-      "start": null,
-      "end": null
+      "days": 1,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
     },
     "firstActiveDate": "2016-03-12",
-    "latestActiveDate": "2026-12-26"
+    "latestActiveDate": "2026-12-28"
   },
   "days": [
     {
@@ -16706,12 +16653,12 @@
     {
       "date": "2025-01-26",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-01-27",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-01-28",
@@ -16726,7 +16673,7 @@
     {
       "date": "2025-01-30",
       "count": 17,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-01-31",
@@ -16855,7 +16802,7 @@
     },
     {
       "date": "2025-02-25",
-      "count": 4,
+      "count": 6,
       "level": 1
     },
     {
@@ -16865,12 +16812,12 @@
     },
     {
       "date": "2025-02-27",
-      "count": 4,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2025-02-28",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -16940,22 +16887,22 @@
     },
     {
       "date": "2025-03-14",
-      "count": 4,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2025-03-15",
-      "count": 11,
+      "count": 15,
       "level": 2
     },
     {
       "date": "2025-03-16",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-03-17",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -16970,38 +16917,38 @@
     },
     {
       "date": "2025-03-20",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-03-21",
       "count": 2,
       "level": 1
     },
     {
+      "date": "2025-03-21",
+      "count": 4,
+      "level": 1
+    },
+    {
       "date": "2025-03-22",
-      "count": 8,
+      "count": 16,
       "level": 2
     },
     {
       "date": "2025-03-23",
-      "count": 22,
+      "count": 42,
       "level": 4
     },
     {
       "date": "2025-03-24",
-      "count": 8,
+      "count": 15,
       "level": 2
     },
     {
       "date": "2025-03-25",
-      "count": 18,
-      "level": 3
+      "count": 35,
+      "level": 4
     },
     {
       "date": "2025-03-26",
-      "count": 5,
-      "level": 1
+      "count": 10,
+      "level": 2
     },
     {
       "date": "2025-03-27",
@@ -17010,7 +16957,7 @@
     },
     {
       "date": "2025-03-28",
-      "count": 4,
+      "count": 8,
       "level": 1
     },
     {
@@ -17035,12 +16982,12 @@
     },
     {
       "date": "2025-04-02",
-      "count": 13,
-      "level": 3
+      "count": 14,
+      "level": 2
     },
     {
       "date": "2025-04-03",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -17055,17 +17002,17 @@
     },
     {
       "date": "2025-04-06",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2025-04-07",
-      "count": 15,
+      "count": 25,
       "level": 3
     },
     {
       "date": "2025-04-08",
-      "count": 5,
+      "count": 9,
       "level": 1
     },
     {
@@ -17075,28 +17022,28 @@
     },
     {
       "date": "2025-04-10",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2025-04-11",
-      "count": 3,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2025-04-12",
-      "count": 6,
-      "level": 1
+      "count": 10,
+      "level": 2
     },
     {
       "date": "2025-04-13",
-      "count": 6,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2025-04-14",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-04-15",
@@ -17110,7 +17057,7 @@
     },
     {
       "date": "2025-04-17",
-      "count": 3,
+      "count": 5,
       "level": 1
     },
     {
@@ -17120,12 +17067,12 @@
     },
     {
       "date": "2025-04-19",
-      "count": 3,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2025-04-20",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
@@ -17135,27 +17082,27 @@
     },
     {
       "date": "2025-04-22",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2025-04-23",
-      "count": 5,
+      "count": 9,
       "level": 1
     },
     {
       "date": "2025-04-24",
-      "count": 3,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2025-04-25",
-      "count": 4,
+      "count": 8,
       "level": 1
     },
     {
       "date": "2025-04-26",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -17165,12 +17112,12 @@
     },
     {
       "date": "2025-04-28",
-      "count": 4,
+      "count": 8,
       "level": 1
     },
     {
       "date": "2025-04-29",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
@@ -17186,7 +17133,7 @@
     {
       "date": "2025-05-02",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-05-03",
@@ -17195,32 +17142,32 @@
     },
     {
       "date": "2025-05-04",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-05-05",
       "count": 4,
       "level": 1
     },
     {
+      "date": "2025-05-05",
+      "count": 8,
+      "level": 1
+    },
+    {
       "date": "2025-05-06",
-      "count": 3,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2025-05-07",
-      "count": 8,
+      "count": 16,
       "level": 2
     },
     {
       "date": "2025-05-08",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2025-05-09",
-      "count": 7,
+      "count": 10,
       "level": 2
     },
     {
@@ -17300,7 +17247,7 @@
     },
     {
       "date": "2025-05-25",
-      "count": 4,
+      "count": 7,
       "level": 1
     },
     {
@@ -17340,7 +17287,7 @@
     },
     {
       "date": "2025-06-02",
-      "count": 3,
+      "count": 5,
       "level": 1
     },
     {
@@ -17431,7 +17378,7 @@
     {
       "date": "2025-06-20",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-06-21",
@@ -17476,7 +17423,7 @@
     {
       "date": "2025-06-29",
       "count": 22,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-06-30",
@@ -17486,12 +17433,12 @@
     {
       "date": "2025-07-01",
       "count": 15,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-02",
       "count": 23,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-07-03",
@@ -17501,12 +17448,12 @@
     {
       "date": "2025-07-04",
       "count": 16,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-05",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-07-06",
@@ -17516,17 +17463,17 @@
     {
       "date": "2025-07-07",
       "count": 25,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-07-08",
       "count": 17,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-09",
       "count": 13,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-10",
@@ -17561,12 +17508,12 @@
     {
       "date": "2025-07-16",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-07-17",
       "count": 14,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-18",
@@ -17606,7 +17553,7 @@
     {
       "date": "2025-07-25",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-07-26",
@@ -17626,7 +17573,7 @@
     {
       "date": "2025-07-29",
       "count": 13,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-07-30",
@@ -17636,17 +17583,17 @@
     {
       "date": "2025-07-31",
       "count": 21,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-08-01",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-08-02",
       "count": 19,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-08-03",
@@ -17665,7 +17612,7 @@
     },
     {
       "date": "2025-08-06",
-      "count": 9,
+      "count": 14,
       "level": 2
     },
     {
@@ -17676,7 +17623,7 @@
     {
       "date": "2025-08-08",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-08-09",
@@ -17696,7 +17643,7 @@
     {
       "date": "2025-08-12",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-08-13",
@@ -17766,12 +17713,12 @@
     {
       "date": "2025-08-26",
       "count": 13,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-08-27",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-08-28",
@@ -17785,18 +17732,18 @@
     },
     {
       "date": "2025-08-30",
-      "count": 1,
+      "count": 5,
       "level": 1
     },
     {
       "date": "2025-08-31",
-      "count": 1,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2025-09-01",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-09-02",
@@ -17925,8 +17872,8 @@
     },
     {
       "date": "2025-09-27",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2025-09-28",
@@ -17935,13 +17882,13 @@
     },
     {
       "date": "2025-09-29",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     },
     {
       "date": "2025-09-30",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2025-10-01",
@@ -18001,7 +17948,7 @@
     {
       "date": "2025-10-12",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-10-13",
@@ -18056,17 +18003,17 @@
     {
       "date": "2025-10-23",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-10-24",
       "count": 15,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-10-25",
       "count": 25,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-10-26",
@@ -18076,7 +18023,7 @@
     {
       "date": "2025-10-27",
       "count": 15,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-10-28",
@@ -18106,7 +18053,7 @@
     {
       "date": "2025-11-02",
       "count": 7,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-11-03",
@@ -18151,7 +18098,7 @@
     {
       "date": "2025-11-11",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-11-12",
@@ -18196,7 +18143,7 @@
     {
       "date": "2025-11-20",
       "count": 24,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2025-11-21",
@@ -18281,17 +18228,17 @@
     {
       "date": "2025-12-07",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-12-08",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-12-09",
       "count": 9,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-12-10",
@@ -18336,7 +18283,7 @@
     {
       "date": "2025-12-18",
       "count": 7,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-12-19",
@@ -18376,12 +18323,12 @@
     {
       "date": "2025-12-26",
       "count": 8,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2025-12-27",
       "count": 14,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-12-28",
@@ -18396,7 +18343,7 @@
     {
       "date": "2025-12-30",
       "count": 18,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2025-12-31",
@@ -18475,17 +18422,17 @@
     },
     {
       "date": "2026-01-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-16",
-      "count": 1,
+      "count": 8,
       "level": 1
     },
     {
+      "date": "2026-01-16",
+      "count": 23,
+      "level": 2
+    },
+    {
       "date": "2026-01-17",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -18530,27 +18477,27 @@
     },
     {
       "date": "2026-01-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-01-27",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-01-28",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-01-29",
       "count": 16,
       "level": 1
     },
     {
+      "date": "2026-01-27",
+      "count": 26,
+      "level": 2
+    },
+    {
+      "date": "2026-01-28",
+      "count": 18,
+      "level": 1
+    },
+    {
+      "date": "2026-01-29",
+      "count": 31,
+      "level": 2
+    },
+    {
       "date": "2026-01-30",
-      "count": 7,
+      "count": 13,
       "level": 1
     },
     {
@@ -18610,18 +18557,18 @@
     },
     {
       "date": "2026-02-11",
-      "count": 19,
-      "level": 2
+      "count": 38,
+      "level": 3
     },
     {
       "date": "2026-02-12",
-      "count": 10,
+      "count": 16,
       "level": 1
     },
     {
       "date": "2026-02-13",
-      "count": 13,
-      "level": 1
+      "count": 26,
+      "level": 2
     },
     {
       "date": "2026-02-14",
@@ -18705,7 +18652,7 @@
     },
     {
       "date": "2026-03-02",
-      "count": 7,
+      "count": 8,
       "level": 1
     },
     {
@@ -18725,7 +18672,7 @@
     },
     {
       "date": "2026-03-06",
-      "count": 6,
+      "count": 7,
       "level": 1
     },
     {
@@ -18916,7 +18863,7 @@
     {
       "date": "2026-04-13",
       "count": 56,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-04-14",
@@ -18980,23 +18927,23 @@
     },
     {
       "date": "2026-04-26",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-04-27",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-04-28",
-      "count": 5,
+      "count": 10,
       "level": 1
     },
     {
       "date": "2026-04-29",
-      "count": 24,
-      "level": 2
+      "count": 48,
+      "level": 3
     },
     {
       "date": "2026-04-30",
@@ -19015,27 +18962,27 @@
     },
     {
       "date": "2026-05-03",
-      "count": 2,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2026-05-04",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-05-05",
       "count": 8,
       "level": 1
     },
     {
+      "date": "2026-05-05",
+      "count": 13,
+      "level": 1
+    },
+    {
       "date": "2026-05-06",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-05-07",
-      "count": 3,
+      "count": 5,
       "level": 1
     },
     {
@@ -19050,17 +18997,17 @@
     },
     {
       "date": "2026-05-10",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-05-11",
       "count": 5,
       "level": 1
     },
     {
+      "date": "2026-05-11",
+      "count": 10,
+      "level": 1
+    },
+    {
       "date": "2026-05-12",
-      "count": 4,
+      "count": 7,
       "level": 1
     },
     {
@@ -19090,13 +19037,13 @@
     },
     {
       "date": "2026-05-18",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-05-19",
-      "count": 12,
-      "level": 1
+      "count": 22,
+      "level": 2
     },
     {
       "date": "2026-05-20",
@@ -19105,27 +19052,27 @@
     },
     {
       "date": "2026-05-21",
-      "count": 7,
+      "count": 8,
       "level": 1
     },
     {
       "date": "2026-05-22",
-      "count": 3,
+      "count": 5,
       "level": 1
     },
     {
       "date": "2026-05-23",
-      "count": 6,
+      "count": 11,
       "level": 1
     },
     {
       "date": "2026-05-24",
-      "count": 29,
-      "level": 2
+      "count": 55,
+      "level": 3
     },
     {
       "date": "2026-05-25",
-      "count": 9,
+      "count": 16,
       "level": 1
     },
     {
@@ -19140,17 +19087,17 @@
     },
     {
       "date": "2026-05-28",
-      "count": 2,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2026-05-29",
-      "count": 5,
+      "count": 10,
       "level": 1
     },
     {
       "date": "2026-05-30",
-      "count": 2,
+      "count": 3,
       "level": 1
     },
     {
@@ -19160,7 +19107,7 @@
     },
     {
       "date": "2026-06-01",
-      "count": 5,
+      "count": 10,
       "level": 1
     },
     {
@@ -19170,7 +19117,7 @@
     },
     {
       "date": "2026-06-03",
-      "count": 8,
+      "count": 15,
       "level": 1
     },
     {
@@ -19195,27 +19142,27 @@
     },
     {
       "date": "2026-06-08",
-      "count": 6,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2026-06-09",
-      "count": 10,
-      "level": 1
+      "count": 19,
+      "level": 2
     },
     {
       "date": "2026-06-10",
-      "count": 10,
-      "level": 1
+      "count": 19,
+      "level": 2
     },
     {
       "date": "2026-06-11",
-      "count": 12,
+      "count": 15,
       "level": 1
     },
     {
       "date": "2026-06-12",
-      "count": 4,
+      "count": 8,
       "level": 1
     },
     {
@@ -19230,7 +19177,7 @@
     },
     {
       "date": "2026-06-15",
-      "count": 3,
+      "count": 4,
       "level": 1
     },
     {
@@ -19241,7 +19188,7 @@
     {
       "date": "2026-06-17",
       "count": 37,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-06-18",
@@ -19270,7 +19217,7 @@
     },
     {
       "date": "2026-06-23",
-      "count": 8,
+      "count": 10,
       "level": 1
     },
     {
@@ -19360,7 +19307,7 @@
     },
     {
       "date": "2026-07-11",
-      "count": 7,
+      "count": 9,
       "level": 1
     },
     {
@@ -19541,7 +19488,7 @@
     {
       "date": "2026-08-16",
       "count": 55,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-08-17",
@@ -19725,12 +19672,12 @@
     },
     {
       "date": "2026-09-22",
-      "count": 8,
+      "count": 15,
       "level": 1
     },
     {
       "date": "2026-09-23",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -19750,7 +19697,7 @@
     },
     {
       "date": "2026-09-27",
-      "count": 20,
+      "count": 22,
       "level": 2
     },
     {
@@ -19771,7 +19718,7 @@
     {
       "date": "2026-10-01",
       "count": 37,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-10-02",
@@ -19795,7 +19742,7 @@
     },
     {
       "date": "2026-10-06",
-      "count": 73,
+      "count": 75,
       "level": 4
     },
     {
@@ -19811,11 +19758,11 @@
     {
       "date": "2026-10-09",
       "count": 56,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-10-10",
-      "count": 3,
+      "count": 4,
       "level": 1
     },
     {
@@ -19825,7 +19772,7 @@
     },
     {
       "date": "2026-10-12",
-      "count": 11,
+      "count": 14,
       "level": 1
     },
     {
@@ -20155,7 +20102,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 11,
+      "count": 14,
       "level": 1
     },
     {
@@ -20170,43 +20117,48 @@
     },
     {
       "date": "2026-12-20",
-      "count": 10,
+      "count": 14,
       "level": 1
     },
     {
       "date": "2026-12-21",
-      "count": 20,
+      "count": 29,
       "level": 2
     },
     {
       "date": "2026-12-22",
-      "count": 18,
-      "level": 1
+      "count": 28,
+      "level": 2
     },
     {
       "date": "2026-12-23",
-      "count": 0,
-      "level": 0
+      "count": 11,
+      "level": 1
     },
     {
       "date": "2026-12-24",
-      "count": 1,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2026-12-25",
-      "count": 0,
-      "level": 0
+      "count": 12,
+      "level": 1
     },
     {
       "date": "2026-12-26",
-      "count": 1,
+      "count": 11,
       "level": 1
     },
     {
       "date": "2026-12-27",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-28",
+      "count": 10,
+      "level": 1
     }
   ],
   "years": [
@@ -20419,13 +20371,13 @@
       "comparisonChangePercent": 8.07
     },
     {
-      "total": 1298,
+      "total": 1468,
       "observedDays": 365,
       "eligibleDays": 365,
-      "activeDays": 250,
-      "activeRate": 68.49,
-      "averagePerDay": 3.556,
-      "averagePerActiveDay": 5.192,
+      "activeDays": 253,
+      "activeRate": 69.32,
+      "averagePerDay": 4.022,
+      "averagePerActiveDay": 5.802,
       "maxDailyCount": 43,
       "peakDates": [
         "2025-06-30"
@@ -20439,16 +20391,16 @@
       "partial": false,
       "through": "2025-12-31",
       "comparisonPreviousTotal": 415,
-      "comparisonChangePercent": 212.77
+      "comparisonChangePercent": 253.73
     },
     {
-      "total": 4187,
-      "observedDays": 361,
-      "eligibleDays": 361,
-      "activeDays": 296,
-      "activeRate": 81.99,
-      "averagePerDay": 11.598,
-      "averagePerActiveDay": 14.145,
+      "total": 4564,
+      "observedDays": 362,
+      "eligibleDays": 362,
+      "activeDays": 301,
+      "activeRate": 83.15,
+      "averagePerDay": 12.608,
+      "averagePerActiveDay": 15.163,
       "maxDailyCount": 145,
       "peakDates": [
         "2026-10-05"
@@ -20460,9 +20412,9 @@
       },
       "year": 2026,
       "partial": true,
-      "through": "2026-12-27",
-      "comparisonPreviousTotal": 1269,
-      "comparisonChangePercent": 229.94
+      "through": "2026-12-28",
+      "comparisonPreviousTotal": 1444,
+      "comparisonChangePercent": 216.07
     }
   ],
   "months": [
@@ -22933,16 +22885,17 @@
       "partial": false
     },
     {
-      "total": 47,
+      "total": 52,
       "observedDays": 28,
       "eligibleDays": 28,
       "activeDays": 18,
       "activeRate": 64.29,
-      "averagePerDay": 1.679,
-      "averagePerActiveDay": 2.611,
-      "maxDailyCount": 5,
+      "averagePerDay": 1.857,
+      "averagePerActiveDay": 2.889,
+      "maxDailyCount": 6,
       "peakDates": [
-        "2025-02-05"
+        "2025-02-25",
+        "2025-02-27"
       ],
       "longestStreak": {
         "days": 13,
@@ -22953,14 +22906,14 @@
       "partial": false
     },
     {
-      "total": 116,
+      "total": 188,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 22,
       "activeRate": 70.97,
-      "averagePerDay": 3.742,
-      "averagePerActiveDay": 5.273,
-      "maxDailyCount": 22,
+      "averagePerDay": 6.065,
+      "averagePerActiveDay": 8.545,
+      "maxDailyCount": 42,
       "peakDates": [
         "2025-03-23"
       ],
@@ -22973,14 +22926,14 @@
       "partial": false
     },
     {
-      "total": 95,
+      "total": 146,
       "observedDays": 30,
       "eligibleDays": 30,
       "activeDays": 23,
       "activeRate": 76.67,
-      "averagePerDay": 3.167,
-      "averagePerActiveDay": 4.13,
-      "maxDailyCount": 15,
+      "averagePerDay": 4.867,
+      "averagePerActiveDay": 6.348,
+      "maxDailyCount": 25,
       "peakDates": [
         "2025-04-07"
       ],
@@ -22993,16 +22946,16 @@
       "partial": false
     },
     {
-      "total": 63,
+      "total": 88,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 16,
       "activeRate": 51.61,
-      "averagePerDay": 2.032,
-      "averagePerActiveDay": 3.938,
-      "maxDailyCount": 11,
+      "averagePerDay": 2.839,
+      "averagePerActiveDay": 5.5,
+      "maxDailyCount": 16,
       "peakDates": [
-        "2025-05-31"
+        "2025-05-07"
       ],
       "longestStreak": {
         "days": 6,
@@ -23013,13 +22966,13 @@
       "partial": false
     },
     {
-      "total": 129,
+      "total": 131,
       "observedDays": 30,
       "eligibleDays": 30,
       "activeDays": 19,
       "activeRate": 63.33,
-      "averagePerDay": 4.3,
-      "averagePerActiveDay": 6.789,
+      "averagePerDay": 4.367,
+      "averagePerActiveDay": 6.895,
       "maxDailyCount": 43,
       "peakDates": [
         "2025-06-30"
@@ -23053,13 +23006,13 @@
       "partial": false
     },
     {
-      "total": 140,
+      "total": 151,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 31,
       "activeRate": 100.0,
-      "averagePerDay": 4.516,
-      "averagePerActiveDay": 4.516,
+      "averagePerDay": 4.871,
+      "averagePerActiveDay": 4.871,
       "maxDailyCount": 19,
       "peakDates": [
         "2025-08-02"
@@ -23073,13 +23026,13 @@
       "partial": false
     },
     {
-      "total": 24,
+      "total": 28,
       "observedDays": 30,
       "eligibleDays": 30,
-      "activeDays": 13,
-      "activeRate": 43.33,
-      "averagePerDay": 0.8,
-      "averagePerActiveDay": 1.846,
+      "activeDays": 16,
+      "activeRate": 53.33,
+      "averagePerDay": 0.933,
+      "averagePerActiveDay": 1.75,
       "maxDailyCount": 9,
       "peakDates": [
         "2025-09-01"
@@ -23153,33 +23106,33 @@
       "partial": false
     },
     {
-      "total": 65,
+      "total": 159,
       "observedDays": 31,
       "eligibleDays": 31,
-      "activeDays": 13,
-      "activeRate": 41.94,
-      "averagePerDay": 2.097,
-      "averagePerActiveDay": 5.0,
-      "maxDailyCount": 16,
+      "activeDays": 15,
+      "activeRate": 48.39,
+      "averagePerDay": 5.129,
+      "averagePerActiveDay": 10.6,
+      "maxDailyCount": 31,
       "peakDates": [
         "2026-01-29"
       ],
       "longestStreak": {
-        "days": 4,
-        "start": "2026-01-27",
+        "days": 5,
+        "start": "2026-01-26",
         "end": "2026-01-30"
       },
       "month": "2026-01",
       "partial": false
     },
     {
-      "total": 264,
+      "total": 302,
       "observedDays": 28,
       "eligibleDays": 28,
       "activeDays": 26,
       "activeRate": 92.86,
-      "averagePerDay": 9.429,
-      "averagePerActiveDay": 10.154,
+      "averagePerDay": 10.786,
+      "averagePerActiveDay": 11.615,
       "maxDailyCount": 40,
       "peakDates": [
         "2026-02-15"
@@ -23193,13 +23146,13 @@
       "partial": false
     },
     {
-      "total": 324,
+      "total": 326,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 28,
       "activeRate": 90.32,
-      "averagePerDay": 10.452,
-      "averagePerActiveDay": 11.571,
+      "averagePerDay": 10.516,
+      "averagePerActiveDay": 11.643,
       "maxDailyCount": 22,
       "peakDates": [
         "2026-03-17",
@@ -23214,13 +23167,13 @@
       "partial": false
     },
     {
-      "total": 432,
+      "total": 463,
       "observedDays": 30,
       "eligibleDays": 30,
       "activeDays": 28,
       "activeRate": 93.33,
-      "averagePerDay": 14.4,
-      "averagePerActiveDay": 15.429,
+      "averagePerDay": 15.433,
+      "averagePerActiveDay": 16.536,
       "maxDailyCount": 56,
       "peakDates": [
         "2026-04-13"
@@ -23234,14 +23187,14 @@
       "partial": false
     },
     {
-      "total": 155,
+      "total": 237,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 26,
       "activeRate": 83.87,
-      "averagePerDay": 5.0,
-      "averagePerActiveDay": 5.962,
-      "maxDailyCount": 29,
+      "averagePerDay": 7.645,
+      "averagePerActiveDay": 9.115,
+      "maxDailyCount": 55,
       "peakDates": [
         "2026-05-24"
       ],
@@ -23254,13 +23207,13 @@
       "partial": false
     },
     {
-      "total": 239,
+      "total": 280,
       "observedDays": 30,
       "eligibleDays": 30,
       "activeDays": 27,
       "activeRate": 90.0,
-      "averagePerDay": 7.967,
-      "averagePerActiveDay": 8.852,
+      "averagePerDay": 9.333,
+      "averagePerActiveDay": 10.37,
       "maxDailyCount": 37,
       "peakDates": [
         "2026-06-17"
@@ -23274,13 +23227,13 @@
       "partial": false
     },
     {
-      "total": 199,
+      "total": 201,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 24,
       "activeRate": 77.42,
-      "averagePerDay": 6.419,
-      "averagePerActiveDay": 8.292,
+      "averagePerDay": 6.484,
+      "averagePerActiveDay": 8.375,
       "maxDailyCount": 28,
       "peakDates": [
         "2026-07-07"
@@ -23314,13 +23267,13 @@
       "partial": false
     },
     {
-      "total": 205,
+      "total": 215,
       "observedDays": 30,
       "eligibleDays": 30,
       "activeDays": 27,
       "activeRate": 90.0,
-      "averagePerDay": 6.833,
-      "averagePerActiveDay": 7.593,
+      "averagePerDay": 7.167,
+      "averagePerActiveDay": 7.963,
       "maxDailyCount": 23,
       "peakDates": [
         "2026-09-28"
@@ -23334,13 +23287,13 @@
       "partial": false
     },
     {
-      "total": 924,
+      "total": 930,
       "observedDays": 31,
       "eligibleDays": 31,
       "activeDays": 29,
       "activeRate": 93.55,
-      "averagePerDay": 29.806,
-      "averagePerActiveDay": 31.862,
+      "averagePerDay": 30.0,
+      "averagePerActiveDay": 32.069,
       "maxDailyCount": 145,
       "peakDates": [
         "2026-10-05"
@@ -23374,13 +23327,13 @@
       "partial": false
     },
     {
-      "total": 209,
-      "observedDays": 27,
-      "eligibleDays": 27,
-      "activeDays": 17,
-      "activeRate": 62.96,
-      "averagePerDay": 7.741,
-      "averagePerActiveDay": 12.294,
+      "total": 280,
+      "observedDays": 28,
+      "eligibleDays": 28,
+      "activeDays": 20,
+      "activeRate": 71.43,
+      "averagePerDay": 10.0,
+      "averagePerActiveDay": 14.0,
       "maxDailyCount": 31,
       "peakDates": [
         "2026-12-14"
@@ -23396,13 +23349,13 @@
   ],
   "weekdays": [
     {
-      "total": 1435,
-      "observedDays": 563,
-      "eligibleDays": 563,
-      "activeDays": 209,
-      "activeRate": 37.12,
-      "averagePerDay": 2.549,
-      "averagePerActiveDay": 6.866,
+      "total": 1529,
+      "observedDays": 564,
+      "eligibleDays": 564,
+      "activeDays": 212,
+      "activeRate": 37.59,
+      "averagePerDay": 2.711,
+      "averagePerActiveDay": 7.212,
       "maxDailyCount": 145,
       "peakDates": [
         "2026-10-05"
@@ -23416,14 +23369,14 @@
       "label": "月"
     },
     {
-      "total": 1263,
+      "total": 1363,
       "observedDays": 563,
       "eligibleDays": 563,
-      "activeDays": 207,
-      "activeRate": 36.77,
-      "averagePerDay": 2.243,
-      "averagePerActiveDay": 6.101,
-      "maxDailyCount": 73,
+      "activeDays": 208,
+      "activeRate": 36.94,
+      "averagePerDay": 2.421,
+      "averagePerActiveDay": 6.553,
+      "maxDailyCount": 75,
       "peakDates": [
         "2026-10-06"
       ],
@@ -23436,13 +23389,13 @@
       "label": "火"
     },
     {
-      "total": 1142,
+      "total": 1246,
       "observedDays": 563,
       "eligibleDays": 563,
-      "activeDays": 185,
-      "activeRate": 32.86,
-      "averagePerDay": 2.028,
-      "averagePerActiveDay": 6.173,
+      "activeDays": 186,
+      "activeRate": 33.04,
+      "averagePerDay": 2.213,
+      "averagePerActiveDay": 6.699,
       "maxDailyCount": 72,
       "peakDates": [
         "2026-10-07"
@@ -23456,13 +23409,13 @@
       "label": "水"
     },
     {
-      "total": 1345,
+      "total": 1400,
       "observedDays": 563,
       "eligibleDays": 563,
-      "activeDays": 194,
-      "activeRate": 34.46,
-      "averagePerDay": 2.389,
-      "averagePerActiveDay": 6.933,
+      "activeDays": 195,
+      "activeRate": 34.64,
+      "averagePerDay": 2.487,
+      "averagePerActiveDay": 7.179,
       "maxDailyCount": 63,
       "peakDates": [
         "2026-08-20"
@@ -23476,13 +23429,13 @@
       "label": "木"
     },
     {
-      "total": 1194,
+      "total": 1277,
       "observedDays": 563,
       "eligibleDays": 563,
-      "activeDays": 207,
-      "activeRate": 36.77,
-      "averagePerDay": 2.121,
-      "averagePerActiveDay": 5.768,
+      "activeDays": 208,
+      "activeRate": 36.94,
+      "averagePerDay": 2.268,
+      "averagePerActiveDay": 6.139,
       "maxDailyCount": 90,
       "peakDates": [
         "2026-10-02"
@@ -23496,13 +23449,13 @@
       "label": "金"
     },
     {
-      "total": 1223,
+      "total": 1268,
       "observedDays": 564,
       "eligibleDays": 564,
-      "activeDays": 234,
-      "activeRate": 41.49,
-      "averagePerDay": 2.168,
-      "averagePerActiveDay": 5.226,
+      "activeDays": 235,
+      "activeRate": 41.67,
+      "averagePerDay": 2.248,
+      "averagePerActiveDay": 5.396,
       "maxDailyCount": 71,
       "peakDates": [
         "2026-10-03"
@@ -23516,13 +23469,13 @@
       "label": "土"
     },
     {
-      "total": 1413,
+      "total": 1479,
       "observedDays": 564,
       "eligibleDays": 564,
       "activeDays": 209,
       "activeRate": 37.06,
-      "averagePerDay": 2.505,
-      "averagePerActiveDay": 6.761,
+      "averagePerDay": 2.622,
+      "averagePerActiveDay": 7.077,
       "maxDailyCount": 103,
       "peakDates": [
         "2026-10-04"
@@ -23554,7 +23507,7 @@
     },
     {
       "date": "2026-10-06",
-      "count": 73,
+      "count": 75,
       "level": 4
     },
     {
