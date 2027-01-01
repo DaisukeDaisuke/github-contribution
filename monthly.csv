@@ -130,4 +130,5 @@ month,partial,total,eligibleDays,activeDays,activeRate,averagePerDay,maxDailyCou
 2026-09,False,215,30,27,90.0,7.167,23
 2026-10,False,930,31,29,93.55,30.0,145
 2026-11,False,355,30,22,73.33,11.833,50
-2026-12,True,280,28,20,71.43,10.0,31
+2026-12,False,348,31,23,74.19,11.226,32
+2027-01,True,24,2,1,50.0,12.0,24

@@ -4013,4 +4013,9 @@ date,weekday,count,level,before_account_created
 2026-12-25,金,12,1,false
 2026-12-26,土,11,1,false
 2026-12-27,日,0,0,false
-2026-12-28,月,10,1,false
+2026-12-28,月,15,1,false
+2026-12-29,火,23,2,false
+2026-12-30,水,32,2,false
+2026-12-31,木,8,1,false
+2027-01-01,金,24,4,false
+2027-01-02,土,0,0,false

@@ -1,5 +1,5 @@
 # DaisukeDaisuke contribution archive
-2016-01-01 — 2026-12-28
+2016-01-01 — 2027-01-02
 ![profile-dark.webp](profile-dark.webp#gh-dark-mode-only) \
 ![profile-light.webp](profile-light.webp#gh-light-mode-only)
 
@@ -8,7 +8,7 @@
 [ダイアログHTML](dialog.html)をブラウザーまたはGitHub Pagesで開くと、プレビューをクリックして全体を表示できます。画像内蔵の単独HTMLです。
 全体表示：index.html、profile-dark.html。
 日別CSV：daily.csv。年別CSV：yearly.csv。月別CSV：monthly.csv。全データ：data.json。
-累計9,562件・活動1,453日。
+累計9,654件・活動1,457日。
 
 ## Activity statistics
 
